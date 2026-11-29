@@ -14,6 +14,7 @@ gui-apps/xremap wlroots
 gui-wm/wayfire -dbus # to use wayfire-session's bus
 media-sound/easyeffects -doc # omit webkit-gtk deps
 sys-apps/busybox -pam static
+sys-apps/nix doc
 sys-apps/util-linux tty-helpers
 www-client/firefox -pgo -telemetry # pgo: can't work with wayland
 www-client/w3m imlib
