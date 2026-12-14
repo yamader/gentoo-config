@@ -1,4 +1,5 @@
 */*::crossdev vanilla
+dev-lang/gforth gcc # configure: error: Clang has a long unfixed bug that makes it unsuitable to compile Gforth. Please use GCC instead
 sys-devel/gcc gcc # gdc
 
 # clang incompat
@@ -7,6 +8,8 @@ sys-devel/gcc gcc # gdc
 <dev-lisp/clisp-2.50      gcc # clang-22: src/compiler.lisp: LIST-INIT-START: start index 44801 too large for
 >=sci-libs/openblas-0.3.34 gcc # lld: error: undefined reference: GOMP_has_masked_thread_num
 >=sys-fs/bees-0.11        gcc # clang++-23: bits/fcntl-linux.h: openat2 is missing exception specification throw()
+dev-libs/jose             gcc # clang-24: error: unknown argument: '-export-symbols-regex=^jose_.*'
+net-libs/libtirpc         gcc # ansi
 net-misc/telnet-bsd       gcc # ansi
 app-office/libreoffice    clang-stable # skia: use of undeclared identifier '__builtin_ia32_vcvtph2ps256'
 dev-cpp/highway           clang-stable # always_inline function * requires target feature 'avx512f', but would be inlined into function compiled without support for 'avx512f'
@@ -17,7 +20,6 @@ net-libs/webkit-gtk       clang-stable # skia: use of undeclared identifier '__b
 # clang error incompat
 app-crypt/chntpw            wnoe-clang16 # [-Wincompatible-pointer-types]; wtf 6 digits version number
 <app-misc/oneko-1.3         wnoe-clang16 # [-Wincompatible-pointer-types]
-<dev-lang/gforth-0.7.4      wnoe-clang16 # [-Wincompatible-function-pointer-types]
 <dev-lang/gnucobol-3.3      wnoe-clang16 # [-Wimplicit-function-declaration]
 <dev-ruby/nokogiri-1.20     wnoe-clang21 # [-Wdefault-const-init-field-unsafe]
 <sci-electronics/ngspice-44 wnoe-clang20 # [-Winvalid-specialization]
